@@ -1,0 +1,28 @@
+    .checkout {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        align-items: stretch;
+        flex-wrap: wrap;
+        flex-direction: row-reverse;
+        
+      }
+
+#cart,
+#billing-address {
+  background-color: #fafafa;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  flex:1;
+}
+#cart {
+  flex: 3;
+}
+#billing-address {
+  flex: 7;
+}
+#payment-methods{
+    display: flex;
+    align-items: center;
+}
